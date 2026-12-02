@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "粮食储备库建设招投标商机雷达"
+display_name_en: "Grain Reserve Warehouse Construction Radar"
+short_description: "查储备粮库土建、筒仓与EPC商机"
+description: "面向粮库工程建设、设计与EPC总承包企业发现粮食储备库建设采购线索；覆盖储备粮库新建扩建与维修改造、平房仓与浅圆仓立筒仓楼房仓、成品粮低温库与食用油储罐、粮库智能化与绿色储粮改造、仓储工艺设备采购安装及监理咨询；默认查全国近30个自然日第1页，排除粮食实物采购与购销轮换、非粮食类物资储备库、通用仓储货架与物流冷库、储备库代储运营托管，分析默认近6个月有限样本。"
+default_prompt: "使用 $grain-reserve-warehouse-construction-radar 查询粮食储备库建设商机，并保留仓型与仓容、建设内容与标段、业务形态、金额口径、资质业绩要求及工期与收购轮换窗口的核验状态。"
+examples_zh:
+  - "查全国近30天粮食储备库建设项目，先看第1页。"
+  - "查河南、山东、江苏储备粮库新建、扩建与浅圆仓立筒仓工程，含监理和EPC总承包。"
+  - "分析近6个月粮库智能化与绿色储粮改造项目，说明仓型、仓容和预算口径。"
+examples_en:
+  - "Find nationwide grain reserve warehouse construction projects from the past 30 days, starting with page one."
+  - "Find reserve granary new build, expansion and squat or vertical silo works in Henan, Shandong and Jiangsu, including supervision and EPC."
+  - "Analyze six months of granary digitalisation and green storage retrofit projects, stating silo types, capacity and budget bases."
+interface:
+  display_name: "粮食储备库建设招投标商机雷达"
+  short_description: "查储备粮库土建、筒仓与EPC商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $grain-reserve-warehouse-construction-radar 查询粮食储备库建设商机。"
